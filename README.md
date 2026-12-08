@@ -1,10 +1,10 @@
 # Introduction-to-Optiperformer
 
 
-## Aim
+# Aim
 Download and install OptiPerformer software on your computer and run a sample file.
 
-## Software required
+# Software required
 Optiwave introduces OptiPerformer, a free photonic design automation tool which harnesses the full power of OptiSystem and creates specific dynamic design scenarios which can be used by students.
 
 The system is *instrumented* with:
@@ -13,7 +13,7 @@ The system is *instrumented* with:
 
 ---
 
-## Procedure
+# Procedure
 
 1. Download and install OptiPerformer from the [optiwave.com](https://optiwave.com) website.
 2. Copy the `Introduction_OptiPerformer.osp` file to your PC.
@@ -36,8 +36,14 @@ The system is *instrumented* with:
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
 ---
-## Result
 
----
+# TABULATION
+<img width="1600" height="1155" alt="image" src="https://github.com/user-attachments/assets/3023a15e-81bd-40b0-b297-e61b8ddfcc90" />
 
+# OBSERVATION
+<img width="1917" height="1027" alt="image" src="https://github.com/user-attachments/assets/70d0f4b8-49fc-46a5-a71a-c0e58ab52927" />
 
+<img width="883" height="717" alt="image" src="https://github.com/user-attachments/assets/70ace2cb-7825-4e28-85a6-cbc4de8e2328" />
+
+# Result
+Thus Optiperformer software was installed and Link performance is evaluated.
